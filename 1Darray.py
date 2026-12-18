@@ -1,0 +1,12 @@
+ import numpy as np
+a = np.array([10, 20, 30, 40, 50])
+print("Original Array:", a)
+print("First Element:", a[0])
+print("Third Element:", a[2])
+print("First Three Elements:", a[0:3])
+print("Elements from Index 2:", a[2:])
+print("Last Two Elements:", a[-2:])
+print("Addition:", a + 5)
+print("Subtraction:", a - 5)
+print("Multiplication:", a * 2)
+print("Division:", a / 2)
