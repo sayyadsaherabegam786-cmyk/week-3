@@ -1,0 +1,16 @@
+import numpy as np
+a = np.array([[10, 20, 30],
+              [40, 50, 60]])
+print("Original 2D Array:")
+print(a)
+print("Element at (0,1):", a[0, 1])
+print("First Row:", a[0])
+print("Second Column:", a[:, 1])
+print("Addition:")
+print(a + 5)
+print("Subtraction:")
+print(a - 5)
+print("Multiplication:")
+print(a * 2)
+print("Transpose:")
+print(a.T)
